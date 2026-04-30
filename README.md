@@ -44,29 +44,6 @@ Each output is connected to an LED, resulting in a <b>running light (chaser) eff
 
 <hr>
 
-<h2>📂 Project Structure</h2>
-<pre>
-led-follower-circuit/
-│
-├── kicad/      → KiCad design files
-├── gerber/     → PCB manufacturing files (.gbr, .drl)
-├── proteus/    → Simulation files
-├── images/     → Project images
-└── README.md
-</pre>
-
-<hr>
-
-<h2>🖼 Preview</h2>
-<p><i>Add your images here:</i></p>
-
-<p align="center">
-  <img src="images/circuit.png" width="400"/>
-  <img src="images/pcb.png" width="400"/>
-</p>
-
-<hr>
-
 <h2>🚀 Applications</h2>
 <ul>
   <li>Decorative lighting</li>
@@ -97,6 +74,6 @@ led-follower-circuit/
 
 <h2 align="center">👨‍💻 Author</h2>
 <p align="center">
-  <b>Your Name</b><br>
+  <b>Aazan Ali Khan</b><br>
   Electrical & Electronics Engineer
 </p>
