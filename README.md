@@ -73,7 +73,14 @@ Each output is connected to an LED, resulting in a <b>running light (chaser) eff
 <hr>
 
 <h2 align="center">👨‍💻 Author</h2>
+
 <p align="center">
   <b>Aazan Ali Khan</b><br>
   Electrical & Electronics Engineer
+</p>
+
+<p align="center">
+  🔗 <a href="https://aazanalikhan.vercel.app/" target="_blank">Portfolio Website</a><br><br>
+  📘 <a href="https://aazanalikhan.vercel.app/projects/project_1/project1.html" target="_blank">
+  View Full Documentation</a>
 </p>
